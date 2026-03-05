@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project is no longer being maintained as of March 2026.
+
 # Tamagotrain!
 
 A love letter to Tamagotchis, and Tube Trains.
